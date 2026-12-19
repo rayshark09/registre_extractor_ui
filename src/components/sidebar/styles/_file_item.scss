@@ -1,0 +1,117 @@
+.file-item {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: background-color 0.2s, border-color 0.2s;
+
+  &--selected {
+    background-color: var(--color-surface-hover);
+    border-color: var(--color-border);
+
+    .file-item__select {
+      color: var(--color-primary);
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    min-width: 0;
+    padding: 5px;
+  }
+
+  &__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 28px;
+    flex-shrink: 0;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--color-text-muted);
+    cursor: pointer;
+
+    &:hover {
+      background: var(--color-surface-hover);
+      color: var(--color-text);
+    }
+  }
+
+  &__select {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    gap: 8px;
+    padding: 5px 3px;
+    border: none;
+    background: transparent;
+    color: var(--color-text-secondary);
+    text-align: left;
+    cursor: pointer;
+
+    svg {
+      flex-shrink: 0;
+      color: var(--color-primary);
+    }
+  }
+
+  &__name {
+    overflow: hidden;
+    flex: 1;
+    font-size: 12px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 6px;
+    background: var(--color-surface-raised);
+    color: var(--color-text-secondary);
+    font-size: 10px;
+  }
+
+  &__delete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    padding: 0;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--color-text-muted);
+    opacity: 0;
+    cursor: pointer;
+    transition: 0.2s;
+
+    &:hover {
+      background: var(--color-danger-bg);
+      color: var(--color-danger);
+    }
+  }
+
+  &:hover {
+    .file-item__delete {
+      opacity: 1;
+    }
+  }
+
+  &__content {
+    min-width: 0;
+  }
+}
