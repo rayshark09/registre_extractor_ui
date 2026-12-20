@@ -1,7 +1,10 @@
 
 import FileList from "./FileList";
+import { useTheme } from "../../context/ThemeContext";
+import { Palette } from "lucide-react";
 
 function Sidebar() {
+  const context = useTheme()
   return (
     <aside className="sidebar" aria-label="Barre latérale">
       <div className="sidebar__header">
@@ -21,6 +24,7 @@ function Sidebar() {
 
       <div className="sidebar__footer">
         <span>Version démo</span>
+        <button onClick={context.toggleTheme}><Palette size={20}/></button>
       </div>
     </aside>
   );
