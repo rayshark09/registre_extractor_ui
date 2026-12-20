@@ -1,7 +1,6 @@
-<!--*********************************************************************************-->
-<!-- ******* Ce dépot contient l'ui pour la demo du projet registre extractor ****** -->
-<!--  pour plus de détail visiter : https://github.com/rayshark09/registre_extractor -->
-<!--*********************************************************************************-->
+
+Ce dépot contient l'ui pour la demo du projet registre extractor pour plus de détail visiter : *https://github.com/rayshark09/registre_extractor*
+***
 
 ## Comment naviguer dans l'UI
 
