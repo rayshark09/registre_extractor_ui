@@ -101,3 +101,18 @@
     }
   }
 }
+
+@media (max-width: 640px) {
+  .extraction-composer {
+    &__content {
+      grid-template-columns: minmax(0, 1fr);
+      align-items: stretch;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+  }
+
+  .extraction-composer .image-uploader {
+    height: auto;
+  }
+}

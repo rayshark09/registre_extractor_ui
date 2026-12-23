@@ -10,7 +10,7 @@ function MainContent() {
             <Panel
             id="datatable"
             defaultSize="70"
-            minSize="60"
+            minSize="50"
             maxSize="85"
             >
                 <DataTable></DataTable>
@@ -22,7 +22,7 @@ function MainContent() {
             id="import"
             defaultSize="30"
             minSize="15"
-            maxSize="40"
+            maxSize="50"
             >
                 <ExtractionComposer></ExtractionComposer>
             </Panel>
