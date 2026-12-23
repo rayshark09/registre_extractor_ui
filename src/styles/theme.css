@@ -1,12 +1,12 @@
 
 :root {
   /* Surfaces */
-  --color-bg: #1c1f27;
-  --color-surface: #252932;
-  --color-surface-raised: #303642;
-  --color-surface-input: #343c49;
-  --color-surface-input-hover: #3c4655;
-  --color-surface-hover: #292f3a;
+  --color-bg: #0d1117;
+  --color-surface: #0d1125;
+  --color-surface-raised: #0d1130;
+  --color-surface-input: #0d1130;
+  --color-surface-input-hover: #0d1217;
+  --color-surface-hover: #0d1217;
 
   /* Textes */
   --color-text: #edf0f5;

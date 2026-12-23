@@ -673,6 +673,17 @@
   cursor: not-allowed;
 }
 
+@media (max-width: 640px) {
+  .extraction-composer__content {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+  .extraction-composer .image-uploader {
+    height: auto;
+  }
+}
 .schema-field {
   display: flex;
   align-items: center;
@@ -790,7 +801,7 @@
   width: 100%;
   min-width: 0;
   min-height: 0;
-  max-height: 140px;
+  max-height: 90px;
   overflow-y: auto;
   overflow-x: hidden;
   padding-right: 3px;
